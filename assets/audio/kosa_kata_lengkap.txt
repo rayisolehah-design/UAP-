@@ -1,0 +1,303 @@
+DAFTAR KOSA KATA DAN TEKS SUARA - APLIKASI TEMAN BELAJAR
+Bahasa: Indonesia
+
+[ANGKA]
+0 -> 0.
+1 -> 1.
+2 -> 2.
+3 -> 3.
+4 -> 4.
+5 -> 5.
+6 -> 6.
+7 -> 7.
+8 -> 8.
+9 -> 9.
+10 -> 10.
+
+[BENDA]
+Api -> Api.
+Angklung -> Angklung.
+Asbak -> Asbak.
+Buku -> Buku.
+Bola -> Bola.
+Baju -> Baju.
+Cermin -> Cermin.
+Cangkir -> Cangkir.
+Celana -> Celana.
+Dompet -> Dompet.
+Dasi -> Dasi.
+Dispenser -> Dispenser.
+Ember -> Ember.
+Earphone -> Earphone.
+Etalase -> Etalase.
+Foto -> Foto.
+Flashdisk -> Flashdisk.
+Forklift -> Forklift.
+Gunting -> Gunting.
+Garpu -> Garpu.
+Gelas -> Gelas.
+Helm -> Helm.
+Handuk -> Handuk.
+Hanger -> Hanger.
+Ikat pinggang -> Ikat pinggang.
+Inkubator -> Inkubator.
+Injektor -> Injektor.
+Jarum -> Jarum.
+Jendela -> Jendela.
+Jaket -> Jaket.
+Kursi -> Kursi.
+Kunci -> Kunci.
+Kasur -> Kasur.
+Lampu -> Lampu.
+Lemari -> Lemari.
+Laci -> Laci.
+Meja -> Meja.
+Mobil -> Mobil.
+Masker -> Masker.
+Nampan -> Nampan.
+Neon -> Neon.
+Nota -> Nota.
+Oven -> Oven.
+Obeng -> Obeng.
+Origami -> Origami.
+Pensil -> Pensil.
+Pintu -> Pintu.
+Panci -> Panci.
+Quick (cairan pembersih) -> Quick.
+Qori (alat) -> Qori.
+Radio -> Radio.
+Rautan -> Rautan.
+Rantai -> Rantai.
+Sendok -> Sendok.
+Sepatu -> Sepatu.
+Sarung -> Sarung.
+Televisi -> Televisi.
+Topi -> Topi.
+Tas -> Tas.
+Uang -> Uang.
+Umbrella (payung) -> Umbrella.
+Urinoir -> Urinoir.
+Vas -> Vas.
+Ventilator -> Ventilator.
+Videotron -> Videotron.
+Wajan -> Wajan.
+Wardrobe (lemari) -> Wardrobe.
+Water heater -> Water heater.
+Xylophone (alat musik) -> Xylophone.
+Yoyo -> Yoyo.
+Yacht (kapal pesiar) -> Yacht.
+Zipper (resleting) -> Zipper.
+Zenith (alat ukur) -> Zenith.
+Zirah -> Zirah.
+
+[CONTOH_VOKAL]
+Apel -> A untuk Apel.
+Ayam -> A untuk Ayam.
+Awan -> A untuk Awan.
+Ikan -> I untuk Ikan.
+Itik -> I untuk Itik.
+Ibu -> I untuk Ibu.
+Ular -> U untuk Ular.
+Udang -> U untuk Udang.
+Ubi -> U untuk Ubi.
+Es -> E untuk Es.
+Ekor -> E untuk Ekor.
+Enak -> E untuk Enak.
+Obat -> O untuk Obat.
+Ombak -> O untuk Ombak.
+Obor -> O untuk Obor.
+
+[EJAAN_HURUF]
+A -> Huruf A. A untuk Alpukat.
+B -> Huruf B. B untuk Bola.
+C -> Huruf C. C untuk Cabai.
+D -> Huruf D. D untuk Domba.
+E -> Huruf E. E untuk Elang.
+F -> Huruf F. F untuk Foto.
+G -> Huruf G. G untuk Gajah.
+H -> Huruf H. H untuk Harimau.
+I -> Huruf I. I untuk Ikan.
+J -> Huruf J. J untuk Jagung.
+K -> Huruf K. K untuk Kucing.
+L -> Huruf L. L untuk Lebah.
+M -> Huruf M. M untuk Mobil.
+N -> Huruf N. N untuk Nanas.
+O -> Huruf O. O untuk Oven.
+P -> Huruf P. P untuk Pisang.
+Q -> Huruf Q. Q untuk Quince.
+R -> Huruf R. R untuk Radio.
+S -> Huruf S. S untuk Sapi.
+T -> Huruf T. T untuk Topi.
+U -> Huruf U. U untuk Ular.
+V -> Huruf V. V untuk Vas.
+W -> Huruf W. W untuk Wortel.
+X -> Huruf X. X untuk Xilofon.
+Y -> Huruf Y. Y untuk Yoyo.
+Z -> Huruf Z. Z untuk Zebra.
+
+[EJAAN_VOKAL]
+A -> Huruf vokal A.
+I -> Huruf vokal I.
+U -> Huruf vokal U.
+E -> Huruf vokal E.
+O -> Huruf vokal O.
+
+[HEWAN]
+Anjing -> Anjing.
+Ayam -> Ayam.
+Angsa -> Angsa.
+Bebek -> Bebek.
+Burung -> Burung.
+Buaya -> Buaya.
+Cicak -> Cicak.
+Cacing -> Cacing.
+Cumi-cumi -> Cumi-cumi.
+Domba -> Domba.
+Dolphin (lumba-lumba) -> Dolphin.
+Dinosaurus -> Dinosaurus.
+Elang -> Elang.
+Ekor Kuning (ikan) -> Ekor Kuning.
+Enchidna -> Enchidna.
+Flamingo -> Flamingo.
+Fennec (rubah) -> Fennec.
+Fosil -> Fosil.
+Gajah -> Gajah.
+Gurita -> Gurita.
+Gelatik -> Gelatik.
+Harimau -> Harimau.
+Hiu -> Hiu.
+Hamster -> Hamster.
+Ikan -> Ikan.
+Iguana -> Iguana.
+Impala -> Impala.
+Jerapah -> Jerapah.
+Jaguar -> Jaguar.
+Jelatang (ubur-ubur kotak) -> Jelatang.
+Kucing -> Kucing.
+Kuda -> Kuda.
+Kambing -> Kambing.
+Singa (Lion) -> Singa.
+Laba-laba -> Laba-laba.
+Lebah -> Lebah.
+Monyet -> Monyet.
+Macan -> Macan.
+Merpati -> Merpati.
+Nuri -> Nuri.
+Nyamuk -> Nyamuk.
+Narwhal (paus bertanduk) -> Narwhal.
+Orangutan -> Orangutan.
+Onta -> Onta.
+Oter (berang-berang) -> Oter.
+Panda -> Panda.
+Penguin -> Penguin.
+Penyu -> Penyu.
+Quail (burung puyuh) -> Quail.
+Quokka -> Quokka.
+Rusa -> Rusa.
+Rajawali -> Rajawali.
+Rubah -> Rubah.
+Sapi -> Sapi.
+Serigala -> Serigala.
+Singa -> Singa.
+Tikus -> Tikus.
+Tupai -> Tupai.
+Trulek -> Trulek.
+Ular -> Ular.
+Udang -> Udang.
+Unta -> Unta.
+Vulture (burung bangkai) -> Vulture.
+Viper -> Viper.
+Vicu?a -> Vicu?a.
+Walabi -> Walabi.
+Whale (paus) -> Whale.
+Wombat -> Wombat.
+Xerus (tupai tanah Afrika) -> Xerus.
+Yak -> Yak.
+Yellowjacket (tawon kuning) -> Yellowjacket.
+Yuyu -> Yuyu.
+Zebra -> Zebra.
+Zokor -> Zokor.
+Zebu -> Zebu.
+
+[TUMBUHAN]
+Alpukat -> Alpukat.
+Anggrek -> Anggrek.
+Asam Jawa -> Asam Jawa.
+Bayam -> Bayam.
+Bambu -> Bambu.
+Bunga Matahari -> Bunga Matahari.
+Cokelat (pohon kakao) -> Cokelat.
+Cabai -> Cabai.
+Cengkeh -> Cengkeh.
+Durian -> Durian.
+Dandelion -> Dandelion.
+Daun Bawang -> Daun Bawang.
+Edelweis -> Edelweis.
+Eboni -> Eboni.
+Enau -> Enau.
+Flamboyan -> Flamboyan.
+Ficus (beringin) -> Ficus.
+Frambos -> Frambos.
+Gandum -> Gandum.
+Gaharu -> Gaharu.
+Gelugur (asam gelugur) -> Gelugur.
+Harendong -> Harendong.
+Haworthia -> Haworthia.
+Hops -> Hops.
+Ilalang -> Ilalang.
+Iles-iles -> Iles-iles.
+Indigo -> Indigo.
+Jagung -> Jagung.
+Jeruk -> Jeruk.
+Jambu -> Jambu.
+Kelapa -> Kelapa.
+Kaktus -> Kaktus.
+Kentang -> Kentang.
+Lobak -> Lobak.
+Lumut -> Lumut.
+Lavender -> Lavender.
+Melati -> Melati.
+Mangga -> Mangga.
+Melinjo -> Melinjo.
+Nangka -> Nangka.
+Nanas -> Nanas.
+Nilam -> Nilam.
+Opium -> Opium.
+Oncom (dari kedelai) -> Oncom.
+Orchid (anggrek) -> Orchid.
+Padi -> Padi.
+Pisang -> Pisang.
+Pepaya -> Pepaya.
+Quince (buah mirip pir) -> Quince.
+Rambutan -> Rambutan.
+Rimbang -> Rimbang.
+Rosa (mawar) -> Rosa.
+Srikaya -> Srikaya.
+Sawi -> Sawi.
+Selada -> Selada.
+Tomat -> Tomat.
+Terong -> Terong.
+Tebu -> Tebu.
+Ubi -> Ubi.
+Ulin -> Ulin.
+Urang-aring -> Urang-aring.
+Vanili -> Vanili.
+Vicia -> Vicia.
+Vinca -> Vinca.
+Waru -> Waru.
+Wijaya Kusuma -> Wijaya Kusuma.
+Wortel -> Wortel.
+Xanthium -> Xanthium.
+Yarrow -> Yarrow.
+Yac?n -> Yac?n.
+Ylang-ylang -> Ylang-ylang.
+Zaitun -> Zaitun.
+Zinnia -> Zinnia.
+Zamio -> Zamio.
+
+[UMPAN_BALIK_BENAR]
+Jawaban benar -> Yeay, kamu hebat!
+
+[UMPAN_BALIK_MENYEMANGATI]
+Jawaban belum tepat -> Ayo coba lagi!
+

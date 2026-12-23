@@ -1,0 +1,48 @@
+name: aplikasi_edukasi_tk
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_tts: ^4.2.3
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/plants/ICON FIKS.jpg"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/plants/
+    - assets/audio/
+    - assets/audio/audio/benda/
+    - assets/audio/audio/hewan/
+    - assets/audio/audio/ejaan huruf/
+    - assets/audio/audio/tumbuhan/
+    - assets/audio/audio/huruf/
+    - assets/audio/audio/angka/
+    - assets/audio/audio/ejaan vokal/
+    - assets/audio/audio/contoh vokal/
+    - assets/audio/audio/audio_assets/
+    - assets/audio/audio/audio tambahan/
+    - assets/audio/audio/plant/
+    - assets/audio/audio/vowel/
+    - assets/audio/audio/letters/
+    - assets/audio/audio/object/

@@ -1,0 +1,1734 @@
+{
+  "bahasa": "id-ID",
+  "catatan_gaya_suara": "Suara anak yang ceria dan antusias; artikulasi jelas, tempo natural sedikit bersemangat, tanpa memperpanjang suku kata atau menambah jeda. Ucapkan teks tepat seperti tertulis dan akhiri audio setelah frasa selesai.",
+  "skrip": [
+    {
+      "id": "letter_a",
+      "kategori": "ejaan_huruf",
+      "kata": "A",
+      "teks_tts": "Huruf A. A untuk Alpukat."
+    },
+    {
+      "id": "tumbuhan_a_1",
+      "kategori": "tumbuhan",
+      "kata": "Alpukat",
+      "teks_tts": "Alpukat."
+    },
+    {
+      "id": "tumbuhan_a_2",
+      "kategori": "tumbuhan",
+      "kata": "Anggrek",
+      "teks_tts": "Anggrek."
+    },
+    {
+      "id": "tumbuhan_a_3",
+      "kategori": "tumbuhan",
+      "kata": "Asam Jawa",
+      "teks_tts": "Asam Jawa."
+    },
+    {
+      "id": "hewan_a_1",
+      "kategori": "hewan",
+      "kata": "Anjing",
+      "teks_tts": "Anjing."
+    },
+    {
+      "id": "hewan_a_2",
+      "kategori": "hewan",
+      "kata": "Ayam",
+      "teks_tts": "Ayam."
+    },
+    {
+      "id": "hewan_a_3",
+      "kategori": "hewan",
+      "kata": "Angsa",
+      "teks_tts": "Angsa."
+    },
+    {
+      "id": "benda_a_1",
+      "kategori": "benda",
+      "kata": "Api",
+      "teks_tts": "Api."
+    },
+    {
+      "id": "benda_a_2",
+      "kategori": "benda",
+      "kata": "Angklung",
+      "teks_tts": "Angklung."
+    },
+    {
+      "id": "benda_a_3",
+      "kategori": "benda",
+      "kata": "Asbak",
+      "teks_tts": "Asbak."
+    },
+    {
+      "id": "letter_b",
+      "kategori": "ejaan_huruf",
+      "kata": "B",
+      "teks_tts": "Huruf B. B untuk Bola."
+    },
+    {
+      "id": "tumbuhan_b_1",
+      "kategori": "tumbuhan",
+      "kata": "Bayam",
+      "teks_tts": "Bayam."
+    },
+    {
+      "id": "tumbuhan_b_2",
+      "kategori": "tumbuhan",
+      "kata": "Bambu",
+      "teks_tts": "Bambu."
+    },
+    {
+      "id": "tumbuhan_b_3",
+      "kategori": "tumbuhan",
+      "kata": "Bunga Matahari",
+      "teks_tts": "Bunga Matahari."
+    },
+    {
+      "id": "hewan_b_1",
+      "kategori": "hewan",
+      "kata": "Bebek",
+      "teks_tts": "Bebek."
+    },
+    {
+      "id": "hewan_b_2",
+      "kategori": "hewan",
+      "kata": "Burung",
+      "teks_tts": "Burung."
+    },
+    {
+      "id": "hewan_b_3",
+      "kategori": "hewan",
+      "kata": "Buaya",
+      "teks_tts": "Buaya."
+    },
+    {
+      "id": "benda_b_1",
+      "kategori": "benda",
+      "kata": "Buku",
+      "teks_tts": "Buku."
+    },
+    {
+      "id": "benda_b_2",
+      "kategori": "benda",
+      "kata": "Bola",
+      "teks_tts": "Bola."
+    },
+    {
+      "id": "benda_b_3",
+      "kategori": "benda",
+      "kata": "Baju",
+      "teks_tts": "Baju."
+    },
+    {
+      "id": "letter_c",
+      "kategori": "ejaan_huruf",
+      "kata": "C",
+      "teks_tts": "Huruf C. C untuk Cabai."
+    },
+    {
+      "id": "tumbuhan_c_1",
+      "kategori": "tumbuhan",
+      "kata": "Cokelat (pohon kakao)",
+      "teks_tts": "Cokelat."
+    },
+    {
+      "id": "tumbuhan_c_2",
+      "kategori": "tumbuhan",
+      "kata": "Cabai",
+      "teks_tts": "Cabai."
+    },
+    {
+      "id": "tumbuhan_c_3",
+      "kategori": "tumbuhan",
+      "kata": "Cengkeh",
+      "teks_tts": "Cengkeh."
+    },
+    {
+      "id": "hewan_c_1",
+      "kategori": "hewan",
+      "kata": "Cicak",
+      "teks_tts": "Cicak."
+    },
+    {
+      "id": "hewan_c_2",
+      "kategori": "hewan",
+      "kata": "Cacing",
+      "teks_tts": "Cacing."
+    },
+    {
+      "id": "hewan_c_3",
+      "kategori": "hewan",
+      "kata": "Cumi-cumi",
+      "teks_tts": "Cumi-cumi."
+    },
+    {
+      "id": "benda_c_1",
+      "kategori": "benda",
+      "kata": "Cermin",
+      "teks_tts": "Cermin."
+    },
+    {
+      "id": "benda_c_2",
+      "kategori": "benda",
+      "kata": "Cangkir",
+      "teks_tts": "Cangkir."
+    },
+    {
+      "id": "benda_c_3",
+      "kategori": "benda",
+      "kata": "Celana",
+      "teks_tts": "Celana."
+    },
+    {
+      "id": "letter_d",
+      "kategori": "ejaan_huruf",
+      "kata": "D",
+      "teks_tts": "Huruf D. D untuk Domba."
+    },
+    {
+      "id": "tumbuhan_d_1",
+      "kategori": "tumbuhan",
+      "kata": "Durian",
+      "teks_tts": "Durian."
+    },
+    {
+      "id": "tumbuhan_d_2",
+      "kategori": "tumbuhan",
+      "kata": "Dandelion",
+      "teks_tts": "Dandelion."
+    },
+    {
+      "id": "tumbuhan_d_3",
+      "kategori": "tumbuhan",
+      "kata": "Daun Bawang",
+      "teks_tts": "Daun Bawang."
+    },
+    {
+      "id": "hewan_d_1",
+      "kategori": "hewan",
+      "kata": "Domba",
+      "teks_tts": "Domba."
+    },
+    {
+      "id": "hewan_d_2",
+      "kategori": "hewan",
+      "kata": "Dolphin (lumba-lumba)",
+      "teks_tts": "Dolphin."
+    },
+    {
+      "id": "hewan_d_3",
+      "kategori": "hewan",
+      "kata": "Dinosaurus",
+      "teks_tts": "Dinosaurus."
+    },
+    {
+      "id": "benda_d_1",
+      "kategori": "benda",
+      "kata": "Dompet",
+      "teks_tts": "Dompet."
+    },
+    {
+      "id": "benda_d_2",
+      "kategori": "benda",
+      "kata": "Dasi",
+      "teks_tts": "Dasi."
+    },
+    {
+      "id": "benda_d_3",
+      "kategori": "benda",
+      "kata": "Dispenser",
+      "teks_tts": "Dispenser."
+    },
+    {
+      "id": "letter_e",
+      "kategori": "ejaan_huruf",
+      "kata": "E",
+      "teks_tts": "Huruf E. E untuk Elang."
+    },
+    {
+      "id": "tumbuhan_e_1",
+      "kategori": "tumbuhan",
+      "kata": "Edelweis",
+      "teks_tts": "Edelweis."
+    },
+    {
+      "id": "tumbuhan_e_2",
+      "kategori": "tumbuhan",
+      "kata": "Eboni",
+      "teks_tts": "Eboni."
+    },
+    {
+      "id": "tumbuhan_e_3",
+      "kategori": "tumbuhan",
+      "kata": "Enau",
+      "teks_tts": "Enau."
+    },
+    {
+      "id": "hewan_e_1",
+      "kategori": "hewan",
+      "kata": "Elang",
+      "teks_tts": "Elang."
+    },
+    {
+      "id": "hewan_e_2",
+      "kategori": "hewan",
+      "kata": "Ekor Kuning (ikan)",
+      "teks_tts": "Ekor Kuning."
+    },
+    {
+      "id": "hewan_e_3",
+      "kategori": "hewan",
+      "kata": "Enchidna",
+      "teks_tts": "Enchidna."
+    },
+    {
+      "id": "benda_e_1",
+      "kategori": "benda",
+      "kata": "Ember",
+      "teks_tts": "Ember."
+    },
+    {
+      "id": "benda_e_2",
+      "kategori": "benda",
+      "kata": "Earphone",
+      "teks_tts": "Earphone."
+    },
+    {
+      "id": "benda_e_3",
+      "kategori": "benda",
+      "kata": "Etalase",
+      "teks_tts": "Etalase."
+    },
+    {
+      "id": "letter_f",
+      "kategori": "ejaan_huruf",
+      "kata": "F",
+      "teks_tts": "Huruf F. F untuk Foto."
+    },
+    {
+      "id": "tumbuhan_f_1",
+      "kategori": "tumbuhan",
+      "kata": "Flamboyan",
+      "teks_tts": "Flamboyan."
+    },
+    {
+      "id": "tumbuhan_f_2",
+      "kategori": "tumbuhan",
+      "kata": "Ficus (beringin)",
+      "teks_tts": "Ficus."
+    },
+    {
+      "id": "tumbuhan_f_3",
+      "kategori": "tumbuhan",
+      "kata": "Frambos",
+      "teks_tts": "Frambos."
+    },
+    {
+      "id": "hewan_f_1",
+      "kategori": "hewan",
+      "kata": "Flamingo",
+      "teks_tts": "Flamingo."
+    },
+    {
+      "id": "hewan_f_2",
+      "kategori": "hewan",
+      "kata": "Fennec (rubah)",
+      "teks_tts": "Fennec."
+    },
+    {
+      "id": "hewan_f_3",
+      "kategori": "hewan",
+      "kata": "Fosil",
+      "teks_tts": "Fosil."
+    },
+    {
+      "id": "benda_f_1",
+      "kategori": "benda",
+      "kata": "Foto",
+      "teks_tts": "Foto."
+    },
+    {
+      "id": "benda_f_2",
+      "kategori": "benda",
+      "kata": "Flashdisk",
+      "teks_tts": "Flashdisk."
+    },
+    {
+      "id": "benda_f_3",
+      "kategori": "benda",
+      "kata": "Forklift",
+      "teks_tts": "Forklift."
+    },
+    {
+      "id": "letter_g",
+      "kategori": "ejaan_huruf",
+      "kata": "G",
+      "teks_tts": "Huruf G. G untuk Gajah."
+    },
+    {
+      "id": "tumbuhan_g_1",
+      "kategori": "tumbuhan",
+      "kata": "Gandum",
+      "teks_tts": "Gandum."
+    },
+    {
+      "id": "tumbuhan_g_2",
+      "kategori": "tumbuhan",
+      "kata": "Gaharu",
+      "teks_tts": "Gaharu."
+    },
+    {
+      "id": "tumbuhan_g_3",
+      "kategori": "tumbuhan",
+      "kata": "Gelugur (asam gelugur)",
+      "teks_tts": "Gelugur."
+    },
+    {
+      "id": "hewan_g_1",
+      "kategori": "hewan",
+      "kata": "Gajah",
+      "teks_tts": "Gajah."
+    },
+    {
+      "id": "hewan_g_2",
+      "kategori": "hewan",
+      "kata": "Gurita",
+      "teks_tts": "Gurita."
+    },
+    {
+      "id": "hewan_g_3",
+      "kategori": "hewan",
+      "kata": "Gelatik",
+      "teks_tts": "Gelatik."
+    },
+    {
+      "id": "benda_g_1",
+      "kategori": "benda",
+      "kata": "Gunting",
+      "teks_tts": "Gunting."
+    },
+    {
+      "id": "benda_g_2",
+      "kategori": "benda",
+      "kata": "Garpu",
+      "teks_tts": "Garpu."
+    },
+    {
+      "id": "benda_g_3",
+      "kategori": "benda",
+      "kata": "Gelas",
+      "teks_tts": "Gelas."
+    },
+    {
+      "id": "letter_h",
+      "kategori": "ejaan_huruf",
+      "kata": "H",
+      "teks_tts": "Huruf H. H untuk Harimau."
+    },
+    {
+      "id": "tumbuhan_h_1",
+      "kategori": "tumbuhan",
+      "kata": "Harendong",
+      "teks_tts": "Harendong."
+    },
+    {
+      "id": "tumbuhan_h_2",
+      "kategori": "tumbuhan",
+      "kata": "Haworthia",
+      "teks_tts": "Haworthia."
+    },
+    {
+      "id": "tumbuhan_h_3",
+      "kategori": "tumbuhan",
+      "kata": "Hops",
+      "teks_tts": "Hops."
+    },
+    {
+      "id": "hewan_h_1",
+      "kategori": "hewan",
+      "kata": "Harimau",
+      "teks_tts": "Harimau."
+    },
+    {
+      "id": "hewan_h_2",
+      "kategori": "hewan",
+      "kata": "Hiu",
+      "teks_tts": "Hiu."
+    },
+    {
+      "id": "hewan_h_3",
+      "kategori": "hewan",
+      "kata": "Hamster",
+      "teks_tts": "Hamster."
+    },
+    {
+      "id": "benda_h_1",
+      "kategori": "benda",
+      "kata": "Helm",
+      "teks_tts": "Helm."
+    },
+    {
+      "id": "benda_h_2",
+      "kategori": "benda",
+      "kata": "Handuk",
+      "teks_tts": "Handuk."
+    },
+    {
+      "id": "benda_h_3",
+      "kategori": "benda",
+      "kata": "Hanger",
+      "teks_tts": "Hanger."
+    },
+    {
+      "id": "letter_i",
+      "kategori": "ejaan_huruf",
+      "kata": "I",
+      "teks_tts": "Huruf I. I untuk Ikan."
+    },
+    {
+      "id": "tumbuhan_i_1",
+      "kategori": "tumbuhan",
+      "kata": "Ilalang",
+      "teks_tts": "Ilalang."
+    },
+    {
+      "id": "tumbuhan_i_2",
+      "kategori": "tumbuhan",
+      "kata": "Iles-iles",
+      "teks_tts": "Iles-iles."
+    },
+    {
+      "id": "tumbuhan_i_3",
+      "kategori": "tumbuhan",
+      "kata": "Indigo",
+      "teks_tts": "Indigo."
+    },
+    {
+      "id": "hewan_i_1",
+      "kategori": "hewan",
+      "kata": "Ikan",
+      "teks_tts": "Ikan."
+    },
+    {
+      "id": "hewan_i_2",
+      "kategori": "hewan",
+      "kata": "Iguana",
+      "teks_tts": "Iguana."
+    },
+    {
+      "id": "hewan_i_3",
+      "kategori": "hewan",
+      "kata": "Impala",
+      "teks_tts": "Impala."
+    },
+    {
+      "id": "benda_i_1",
+      "kategori": "benda",
+      "kata": "Ikat pinggang",
+      "teks_tts": "Ikat pinggang."
+    },
+    {
+      "id": "benda_i_2",
+      "kategori": "benda",
+      "kata": "Inkubator",
+      "teks_tts": "Inkubator."
+    },
+    {
+      "id": "benda_i_3",
+      "kategori": "benda",
+      "kata": "Injektor",
+      "teks_tts": "Injektor."
+    },
+    {
+      "id": "letter_j",
+      "kategori": "ejaan_huruf",
+      "kata": "J",
+      "teks_tts": "Huruf J. J untuk Jagung."
+    },
+    {
+      "id": "tumbuhan_j_1",
+      "kategori": "tumbuhan",
+      "kata": "Jagung",
+      "teks_tts": "Jagung."
+    },
+    {
+      "id": "tumbuhan_j_2",
+      "kategori": "tumbuhan",
+      "kata": "Jeruk",
+      "teks_tts": "Jeruk."
+    },
+    {
+      "id": "tumbuhan_j_3",
+      "kategori": "tumbuhan",
+      "kata": "Jambu",
+      "teks_tts": "Jambu."
+    },
+    {
+      "id": "hewan_j_1",
+      "kategori": "hewan",
+      "kata": "Jerapah",
+      "teks_tts": "Jerapah."
+    },
+    {
+      "id": "hewan_j_2",
+      "kategori": "hewan",
+      "kata": "Jaguar",
+      "teks_tts": "Jaguar."
+    },
+    {
+      "id": "hewan_j_3",
+      "kategori": "hewan",
+      "kata": "Jelatang (ubur-ubur kotak)",
+      "teks_tts": "Jelatang."
+    },
+    {
+      "id": "benda_j_1",
+      "kategori": "benda",
+      "kata": "Jarum",
+      "teks_tts": "Jarum."
+    },
+    {
+      "id": "benda_j_2",
+      "kategori": "benda",
+      "kata": "Jendela",
+      "teks_tts": "Jendela."
+    },
+    {
+      "id": "benda_j_3",
+      "kategori": "benda",
+      "kata": "Jaket",
+      "teks_tts": "Jaket."
+    },
+    {
+      "id": "letter_k",
+      "kategori": "ejaan_huruf",
+      "kata": "K",
+      "teks_tts": "Huruf K. K untuk Kucing."
+    },
+    {
+      "id": "tumbuhan_k_1",
+      "kategori": "tumbuhan",
+      "kata": "Kelapa",
+      "teks_tts": "Kelapa."
+    },
+    {
+      "id": "tumbuhan_k_2",
+      "kategori": "tumbuhan",
+      "kata": "Kaktus",
+      "teks_tts": "Kaktus."
+    },
+    {
+      "id": "tumbuhan_k_3",
+      "kategori": "tumbuhan",
+      "kata": "Kentang",
+      "teks_tts": "Kentang."
+    },
+    {
+      "id": "hewan_k_1",
+      "kategori": "hewan",
+      "kata": "Kucing",
+      "teks_tts": "Kucing."
+    },
+    {
+      "id": "hewan_k_2",
+      "kategori": "hewan",
+      "kata": "Kuda",
+      "teks_tts": "Kuda."
+    },
+    {
+      "id": "hewan_k_3",
+      "kategori": "hewan",
+      "kata": "Kambing",
+      "teks_tts": "Kambing."
+    },
+    {
+      "id": "benda_k_1",
+      "kategori": "benda",
+      "kata": "Kursi",
+      "teks_tts": "Kursi."
+    },
+    {
+      "id": "benda_k_2",
+      "kategori": "benda",
+      "kata": "Kunci",
+      "teks_tts": "Kunci."
+    },
+    {
+      "id": "benda_k_3",
+      "kategori": "benda",
+      "kata": "Kasur",
+      "teks_tts": "Kasur."
+    },
+    {
+      "id": "letter_l",
+      "kategori": "ejaan_huruf",
+      "kata": "L",
+      "teks_tts": "Huruf L. L untuk Lebah."
+    },
+    {
+      "id": "tumbuhan_l_1",
+      "kategori": "tumbuhan",
+      "kata": "Lobak",
+      "teks_tts": "Lobak."
+    },
+    {
+      "id": "tumbuhan_l_2",
+      "kategori": "tumbuhan",
+      "kata": "Lumut",
+      "teks_tts": "Lumut."
+    },
+    {
+      "id": "tumbuhan_l_3",
+      "kategori": "tumbuhan",
+      "kata": "Lavender",
+      "teks_tts": "Lavender."
+    },
+    {
+      "id": "hewan_l_1",
+      "kategori": "hewan",
+      "kata": "Singa (Lion)",
+      "teks_tts": "Singa."
+    },
+    {
+      "id": "hewan_l_2",
+      "kategori": "hewan",
+      "kata": "Laba-laba",
+      "teks_tts": "Laba-laba."
+    },
+    {
+      "id": "hewan_l_3",
+      "kategori": "hewan",
+      "kata": "Lebah",
+      "teks_tts": "Lebah."
+    },
+    {
+      "id": "benda_l_1",
+      "kategori": "benda",
+      "kata": "Lampu",
+      "teks_tts": "Lampu."
+    },
+    {
+      "id": "benda_l_2",
+      "kategori": "benda",
+      "kata": "Lemari",
+      "teks_tts": "Lemari."
+    },
+    {
+      "id": "benda_l_3",
+      "kategori": "benda",
+      "kata": "Laci",
+      "teks_tts": "Laci."
+    },
+    {
+      "id": "letter_m",
+      "kategori": "ejaan_huruf",
+      "kata": "M",
+      "teks_tts": "Huruf M. M untuk Mobil."
+    },
+    {
+      "id": "tumbuhan_m_1",
+      "kategori": "tumbuhan",
+      "kata": "Melati",
+      "teks_tts": "Melati."
+    },
+    {
+      "id": "tumbuhan_m_2",
+      "kategori": "tumbuhan",
+      "kata": "Mangga",
+      "teks_tts": "Mangga."
+    },
+    {
+      "id": "tumbuhan_m_3",
+      "kategori": "tumbuhan",
+      "kata": "Melinjo",
+      "teks_tts": "Melinjo."
+    },
+    {
+      "id": "hewan_m_1",
+      "kategori": "hewan",
+      "kata": "Monyet",
+      "teks_tts": "Monyet."
+    },
+    {
+      "id": "hewan_m_2",
+      "kategori": "hewan",
+      "kata": "Macan",
+      "teks_tts": "Macan."
+    },
+    {
+      "id": "hewan_m_3",
+      "kategori": "hewan",
+      "kata": "Merpati",
+      "teks_tts": "Merpati."
+    },
+    {
+      "id": "benda_m_1",
+      "kategori": "benda",
+      "kata": "Meja",
+      "teks_tts": "Meja."
+    },
+    {
+      "id": "benda_m_2",
+      "kategori": "benda",
+      "kata": "Mobil",
+      "teks_tts": "Mobil."
+    },
+    {
+      "id": "benda_m_3",
+      "kategori": "benda",
+      "kata": "Masker",
+      "teks_tts": "Masker."
+    },
+    {
+      "id": "letter_n",
+      "kategori": "ejaan_huruf",
+      "kata": "N",
+      "teks_tts": "Huruf N. N untuk Nanas."
+    },
+    {
+      "id": "tumbuhan_n_1",
+      "kategori": "tumbuhan",
+      "kata": "Nangka",
+      "teks_tts": "Nangka."
+    },
+    {
+      "id": "tumbuhan_n_2",
+      "kategori": "tumbuhan",
+      "kata": "Nanas",
+      "teks_tts": "Nanas."
+    },
+    {
+      "id": "tumbuhan_n_3",
+      "kategori": "tumbuhan",
+      "kata": "Nilam",
+      "teks_tts": "Nilam."
+    },
+    {
+      "id": "hewan_n_1",
+      "kategori": "hewan",
+      "kata": "Nuri",
+      "teks_tts": "Nuri."
+    },
+    {
+      "id": "hewan_n_2",
+      "kategori": "hewan",
+      "kata": "Nyamuk",
+      "teks_tts": "Nyamuk."
+    },
+    {
+      "id": "hewan_n_3",
+      "kategori": "hewan",
+      "kata": "Narwhal (paus bertanduk)",
+      "teks_tts": "Narwhal."
+    },
+    {
+      "id": "benda_n_1",
+      "kategori": "benda",
+      "kata": "Nampan",
+      "teks_tts": "Nampan."
+    },
+    {
+      "id": "benda_n_2",
+      "kategori": "benda",
+      "kata": "Neon",
+      "teks_tts": "Neon."
+    },
+    {
+      "id": "benda_n_3",
+      "kategori": "benda",
+      "kata": "Nota",
+      "teks_tts": "Nota."
+    },
+    {
+      "id": "letter_o",
+      "kategori": "ejaan_huruf",
+      "kata": "O",
+      "teks_tts": "Huruf O. O untuk Oven."
+    },
+    {
+      "id": "tumbuhan_o_1",
+      "kategori": "tumbuhan",
+      "kata": "Opium",
+      "teks_tts": "Opium."
+    },
+    {
+      "id": "tumbuhan_o_2",
+      "kategori": "tumbuhan",
+      "kata": "Oncom (dari kedelai)",
+      "teks_tts": "Oncom."
+    },
+    {
+      "id": "tumbuhan_o_3",
+      "kategori": "tumbuhan",
+      "kata": "Orchid (anggrek)",
+      "teks_tts": "Orchid."
+    },
+    {
+      "id": "hewan_o_1",
+      "kategori": "hewan",
+      "kata": "Orangutan",
+      "teks_tts": "Orangutan."
+    },
+    {
+      "id": "hewan_o_2",
+      "kategori": "hewan",
+      "kata": "Onta",
+      "teks_tts": "Onta."
+    },
+    {
+      "id": "hewan_o_3",
+      "kategori": "hewan",
+      "kata": "Oter (berang-berang)",
+      "teks_tts": "Oter."
+    },
+    {
+      "id": "benda_o_1",
+      "kategori": "benda",
+      "kata": "Oven",
+      "teks_tts": "Oven."
+    },
+    {
+      "id": "benda_o_2",
+      "kategori": "benda",
+      "kata": "Obeng",
+      "teks_tts": "Obeng."
+    },
+    {
+      "id": "benda_o_3",
+      "kategori": "benda",
+      "kata": "Origami",
+      "teks_tts": "Origami."
+    },
+    {
+      "id": "letter_p",
+      "kategori": "ejaan_huruf",
+      "kata": "P",
+      "teks_tts": "Huruf P. P untuk Pisang."
+    },
+    {
+      "id": "tumbuhan_p_1",
+      "kategori": "tumbuhan",
+      "kata": "Padi",
+      "teks_tts": "Padi."
+    },
+    {
+      "id": "tumbuhan_p_2",
+      "kategori": "tumbuhan",
+      "kata": "Pisang",
+      "teks_tts": "Pisang."
+    },
+    {
+      "id": "tumbuhan_p_3",
+      "kategori": "tumbuhan",
+      "kata": "Pepaya",
+      "teks_tts": "Pepaya."
+    },
+    {
+      "id": "hewan_p_1",
+      "kategori": "hewan",
+      "kata": "Panda",
+      "teks_tts": "Panda."
+    },
+    {
+      "id": "hewan_p_2",
+      "kategori": "hewan",
+      "kata": "Penguin",
+      "teks_tts": "Penguin."
+    },
+    {
+      "id": "hewan_p_3",
+      "kategori": "hewan",
+      "kata": "Penyu",
+      "teks_tts": "Penyu."
+    },
+    {
+      "id": "benda_p_1",
+      "kategori": "benda",
+      "kata": "Pensil",
+      "teks_tts": "Pensil."
+    },
+    {
+      "id": "benda_p_2",
+      "kategori": "benda",
+      "kata": "Pintu",
+      "teks_tts": "Pintu."
+    },
+    {
+      "id": "benda_p_3",
+      "kategori": "benda",
+      "kata": "Panci",
+      "teks_tts": "Panci."
+    },
+    {
+      "id": "letter_q",
+      "kategori": "ejaan_huruf",
+      "kata": "Q",
+      "teks_tts": "Huruf Q. Q untuk Quince."
+    },
+    {
+      "id": "tumbuhan_q_1",
+      "kategori": "tumbuhan",
+      "kata": "Quince (buah mirip pir)",
+      "teks_tts": "Quince."
+    },
+    {
+      "id": "hewan_q_1",
+      "kategori": "hewan",
+      "kata": "Quail (burung puyuh)",
+      "teks_tts": "Quail."
+    },
+    {
+      "id": "hewan_q_2",
+      "kategori": "hewan",
+      "kata": "Quokka",
+      "teks_tts": "Quokka."
+    },
+    {
+      "id": "benda_q_1",
+      "kategori": "benda",
+      "kata": "Quick (cairan pembersih)",
+      "teks_tts": "Quick."
+    },
+    {
+      "id": "benda_q_2",
+      "kategori": "benda",
+      "kata": "Qori (alat)",
+      "teks_tts": "Qori."
+    },
+    {
+      "id": "letter_r",
+      "kategori": "ejaan_huruf",
+      "kata": "R",
+      "teks_tts": "Huruf R. R untuk Radio."
+    },
+    {
+      "id": "tumbuhan_r_1",
+      "kategori": "tumbuhan",
+      "kata": "Rambutan",
+      "teks_tts": "Rambutan."
+    },
+    {
+      "id": "tumbuhan_r_2",
+      "kategori": "tumbuhan",
+      "kata": "Rimbang",
+      "teks_tts": "Rimbang."
+    },
+    {
+      "id": "tumbuhan_r_3",
+      "kategori": "tumbuhan",
+      "kata": "Rosa (mawar)",
+      "teks_tts": "Rosa."
+    },
+    {
+      "id": "hewan_r_1",
+      "kategori": "hewan",
+      "kata": "Rusa",
+      "teks_tts": "Rusa."
+    },
+    {
+      "id": "hewan_r_2",
+      "kategori": "hewan",
+      "kata": "Rajawali",
+      "teks_tts": "Rajawali."
+    },
+    {
+      "id": "hewan_r_3",
+      "kategori": "hewan",
+      "kata": "Rubah",
+      "teks_tts": "Rubah."
+    },
+    {
+      "id": "benda_r_1",
+      "kategori": "benda",
+      "kata": "Radio",
+      "teks_tts": "Radio."
+    },
+    {
+      "id": "benda_r_2",
+      "kategori": "benda",
+      "kata": "Rautan",
+      "teks_tts": "Rautan."
+    },
+    {
+      "id": "benda_r_3",
+      "kategori": "benda",
+      "kata": "Rantai",
+      "teks_tts": "Rantai."
+    },
+    {
+      "id": "letter_s",
+      "kategori": "ejaan_huruf",
+      "kata": "S",
+      "teks_tts": "Huruf S. S untuk Sapi."
+    },
+    {
+      "id": "tumbuhan_s_1",
+      "kategori": "tumbuhan",
+      "kata": "Srikaya",
+      "teks_tts": "Srikaya."
+    },
+    {
+      "id": "tumbuhan_s_2",
+      "kategori": "tumbuhan",
+      "kata": "Sawi",
+      "teks_tts": "Sawi."
+    },
+    {
+      "id": "tumbuhan_s_3",
+      "kategori": "tumbuhan",
+      "kata": "Selada",
+      "teks_tts": "Selada."
+    },
+    {
+      "id": "hewan_s_1",
+      "kategori": "hewan",
+      "kata": "Sapi",
+      "teks_tts": "Sapi."
+    },
+    {
+      "id": "hewan_s_2",
+      "kategori": "hewan",
+      "kata": "Serigala",
+      "teks_tts": "Serigala."
+    },
+    {
+      "id": "hewan_s_3",
+      "kategori": "hewan",
+      "kata": "Singa",
+      "teks_tts": "Singa."
+    },
+    {
+      "id": "benda_s_1",
+      "kategori": "benda",
+      "kata": "Sendok",
+      "teks_tts": "Sendok."
+    },
+    {
+      "id": "benda_s_2",
+      "kategori": "benda",
+      "kata": "Sepatu",
+      "teks_tts": "Sepatu."
+    },
+    {
+      "id": "benda_s_3",
+      "kategori": "benda",
+      "kata": "Sarung",
+      "teks_tts": "Sarung."
+    },
+    {
+      "id": "letter_t",
+      "kategori": "ejaan_huruf",
+      "kata": "T",
+      "teks_tts": "Huruf T. T untuk Topi."
+    },
+    {
+      "id": "tumbuhan_t_1",
+      "kategori": "tumbuhan",
+      "kata": "Tomat",
+      "teks_tts": "Tomat."
+    },
+    {
+      "id": "tumbuhan_t_2",
+      "kategori": "tumbuhan",
+      "kata": "Terong",
+      "teks_tts": "Terong."
+    },
+    {
+      "id": "tumbuhan_t_3",
+      "kategori": "tumbuhan",
+      "kata": "Tebu",
+      "teks_tts": "Tebu."
+    },
+    {
+      "id": "hewan_t_1",
+      "kategori": "hewan",
+      "kata": "Tikus",
+      "teks_tts": "Tikus."
+    },
+    {
+      "id": "hewan_t_2",
+      "kategori": "hewan",
+      "kata": "Tupai",
+      "teks_tts": "Tupai."
+    },
+    {
+      "id": "hewan_t_3",
+      "kategori": "hewan",
+      "kata": "Trulek",
+      "teks_tts": "Trulek."
+    },
+    {
+      "id": "benda_t_1",
+      "kategori": "benda",
+      "kata": "Televisi",
+      "teks_tts": "Televisi."
+    },
+    {
+      "id": "benda_t_2",
+      "kategori": "benda",
+      "kata": "Topi",
+      "teks_tts": "Topi."
+    },
+    {
+      "id": "benda_t_3",
+      "kategori": "benda",
+      "kata": "Tas",
+      "teks_tts": "Tas."
+    },
+    {
+      "id": "letter_u",
+      "kategori": "ejaan_huruf",
+      "kata": "U",
+      "teks_tts": "Huruf U. U untuk Ular."
+    },
+    {
+      "id": "tumbuhan_u_1",
+      "kategori": "tumbuhan",
+      "kata": "Ubi",
+      "teks_tts": "Ubi."
+    },
+    {
+      "id": "tumbuhan_u_2",
+      "kategori": "tumbuhan",
+      "kata": "Ulin",
+      "teks_tts": "Ulin."
+    },
+    {
+      "id": "tumbuhan_u_3",
+      "kategori": "tumbuhan",
+      "kata": "Urang-aring",
+      "teks_tts": "Urang-aring."
+    },
+    {
+      "id": "hewan_u_1",
+      "kategori": "hewan",
+      "kata": "Ular",
+      "teks_tts": "Ular."
+    },
+    {
+      "id": "hewan_u_2",
+      "kategori": "hewan",
+      "kata": "Udang",
+      "teks_tts": "Udang."
+    },
+    {
+      "id": "hewan_u_3",
+      "kategori": "hewan",
+      "kata": "Unta",
+      "teks_tts": "Unta."
+    },
+    {
+      "id": "benda_u_1",
+      "kategori": "benda",
+      "kata": "Uang",
+      "teks_tts": "Uang."
+    },
+    {
+      "id": "benda_u_2",
+      "kategori": "benda",
+      "kata": "Umbrella (payung)",
+      "teks_tts": "Umbrella."
+    },
+    {
+      "id": "benda_u_3",
+      "kategori": "benda",
+      "kata": "Urinoir",
+      "teks_tts": "Urinoir."
+    },
+    {
+      "id": "letter_v",
+      "kategori": "ejaan_huruf",
+      "kata": "V",
+      "teks_tts": "Huruf V. V untuk Vas."
+    },
+    {
+      "id": "tumbuhan_v_1",
+      "kategori": "tumbuhan",
+      "kata": "Vanili",
+      "teks_tts": "Vanili."
+    },
+    {
+      "id": "tumbuhan_v_2",
+      "kategori": "tumbuhan",
+      "kata": "Vicia",
+      "teks_tts": "Vicia."
+    },
+    {
+      "id": "tumbuhan_v_3",
+      "kategori": "tumbuhan",
+      "kata": "Vinca",
+      "teks_tts": "Vinca."
+    },
+    {
+      "id": "hewan_v_1",
+      "kategori": "hewan",
+      "kata": "Vulture (burung bangkai)",
+      "teks_tts": "Vulture."
+    },
+    {
+      "id": "hewan_v_2",
+      "kategori": "hewan",
+      "kata": "Viper",
+      "teks_tts": "Viper."
+    },
+    {
+      "id": "hewan_v_3",
+      "kategori": "hewan",
+      "kata": "Vicu?a",
+      "teks_tts": "Vicu?a."
+    },
+    {
+      "id": "benda_v_1",
+      "kategori": "benda",
+      "kata": "Vas",
+      "teks_tts": "Vas."
+    },
+    {
+      "id": "benda_v_2",
+      "kategori": "benda",
+      "kata": "Ventilator",
+      "teks_tts": "Ventilator."
+    },
+    {
+      "id": "benda_v_3",
+      "kategori": "benda",
+      "kata": "Videotron",
+      "teks_tts": "Videotron."
+    },
+    {
+      "id": "letter_w",
+      "kategori": "ejaan_huruf",
+      "kata": "W",
+      "teks_tts": "Huruf W. W untuk Wortel."
+    },
+    {
+      "id": "tumbuhan_w_1",
+      "kategori": "tumbuhan",
+      "kata": "Waru",
+      "teks_tts": "Waru."
+    },
+    {
+      "id": "tumbuhan_w_2",
+      "kategori": "tumbuhan",
+      "kata": "Wijaya Kusuma",
+      "teks_tts": "Wijaya Kusuma."
+    },
+    {
+      "id": "tumbuhan_w_3",
+      "kategori": "tumbuhan",
+      "kata": "Wortel",
+      "teks_tts": "Wortel."
+    },
+    {
+      "id": "hewan_w_1",
+      "kategori": "hewan",
+      "kata": "Walabi",
+      "teks_tts": "Walabi."
+    },
+    {
+      "id": "hewan_w_2",
+      "kategori": "hewan",
+      "kata": "Whale (paus)",
+      "teks_tts": "Whale."
+    },
+    {
+      "id": "hewan_w_3",
+      "kategori": "hewan",
+      "kata": "Wombat",
+      "teks_tts": "Wombat."
+    },
+    {
+      "id": "benda_w_1",
+      "kategori": "benda",
+      "kata": "Wajan",
+      "teks_tts": "Wajan."
+    },
+    {
+      "id": "benda_w_2",
+      "kategori": "benda",
+      "kata": "Wardrobe (lemari)",
+      "teks_tts": "Wardrobe."
+    },
+    {
+      "id": "benda_w_3",
+      "kategori": "benda",
+      "kata": "Water heater",
+      "teks_tts": "Water heater."
+    },
+    {
+      "id": "letter_x",
+      "kategori": "ejaan_huruf",
+      "kata": "X",
+      "teks_tts": "Huruf X. X untuk Xilofon."
+    },
+    {
+      "id": "tumbuhan_x_1",
+      "kategori": "tumbuhan",
+      "kata": "Xanthium",
+      "teks_tts": "Xanthium."
+    },
+    {
+      "id": "hewan_x_1",
+      "kategori": "hewan",
+      "kata": "Xerus (tupai tanah Afrika)",
+      "teks_tts": "Xerus."
+    },
+    {
+      "id": "benda_x_1",
+      "kategori": "benda",
+      "kata": "Xylophone (alat musik)",
+      "teks_tts": "Xylophone."
+    },
+    {
+      "id": "letter_y",
+      "kategori": "ejaan_huruf",
+      "kata": "Y",
+      "teks_tts": "Huruf Y. Y untuk Yoyo."
+    },
+    {
+      "id": "tumbuhan_y_1",
+      "kategori": "tumbuhan",
+      "kata": "Yarrow",
+      "teks_tts": "Yarrow."
+    },
+    {
+      "id": "tumbuhan_y_2",
+      "kategori": "tumbuhan",
+      "kata": "Yac?n",
+      "teks_tts": "Yac?n."
+    },
+    {
+      "id": "tumbuhan_y_3",
+      "kategori": "tumbuhan",
+      "kata": "Ylang-ylang",
+      "teks_tts": "Ylang-ylang."
+    },
+    {
+      "id": "hewan_y_1",
+      "kategori": "hewan",
+      "kata": "Yak",
+      "teks_tts": "Yak."
+    },
+    {
+      "id": "hewan_y_2",
+      "kategori": "hewan",
+      "kata": "Yellowjacket (tawon kuning)",
+      "teks_tts": "Yellowjacket."
+    },
+    {
+      "id": "hewan_y_3",
+      "kategori": "hewan",
+      "kata": "Yuyu",
+      "teks_tts": "Yuyu."
+    },
+    {
+      "id": "benda_y_1",
+      "kategori": "benda",
+      "kata": "Yoyo",
+      "teks_tts": "Yoyo."
+    },
+    {
+      "id": "benda_y_2",
+      "kategori": "benda",
+      "kata": "Yacht (kapal pesiar)",
+      "teks_tts": "Yacht."
+    },
+    {
+      "id": "letter_z",
+      "kategori": "ejaan_huruf",
+      "kata": "Z",
+      "teks_tts": "Huruf Z. Z untuk Zebra."
+    },
+    {
+      "id": "tumbuhan_z_1",
+      "kategori": "tumbuhan",
+      "kata": "Zaitun",
+      "teks_tts": "Zaitun."
+    },
+    {
+      "id": "tumbuhan_z_2",
+      "kategori": "tumbuhan",
+      "kata": "Zinnia",
+      "teks_tts": "Zinnia."
+    },
+    {
+      "id": "tumbuhan_z_3",
+      "kategori": "tumbuhan",
+      "kata": "Zamio",
+      "teks_tts": "Zamio."
+    },
+    {
+      "id": "hewan_z_1",
+      "kategori": "hewan",
+      "kata": "Zebra",
+      "teks_tts": "Zebra."
+    },
+    {
+      "id": "hewan_z_2",
+      "kategori": "hewan",
+      "kata": "Zokor",
+      "teks_tts": "Zokor."
+    },
+    {
+      "id": "hewan_z_3",
+      "kategori": "hewan",
+      "kata": "Zebu",
+      "teks_tts": "Zebu."
+    },
+    {
+      "id": "benda_z_1",
+      "kategori": "benda",
+      "kata": "Zipper (resleting)",
+      "teks_tts": "Zipper."
+    },
+    {
+      "id": "benda_z_2",
+      "kategori": "benda",
+      "kata": "Zenith (alat ukur)",
+      "teks_tts": "Zenith."
+    },
+    {
+      "id": "benda_z_3",
+      "kategori": "benda",
+      "kata": "Zirah",
+      "teks_tts": "Zirah."
+    },
+    {
+      "id": "vowel_a",
+      "kategori": "ejaan_vokal",
+      "kata": "A",
+      "teks_tts": "Huruf vokal A."
+    },
+    {
+      "id": "vowel_a_word_1",
+      "kategori": "contoh_vokal",
+      "kata": "Apel",
+      "teks_tts": "A untuk Apel."
+    },
+    {
+      "id": "vowel_a_word_2",
+      "kategori": "contoh_vokal",
+      "kata": "Ayam",
+      "teks_tts": "A untuk Ayam."
+    },
+    {
+      "id": "vowel_a_word_3",
+      "kategori": "contoh_vokal",
+      "kata": "Awan",
+      "teks_tts": "A untuk Awan."
+    },
+    {
+      "id": "vowel_i",
+      "kategori": "ejaan_vokal",
+      "kata": "I",
+      "teks_tts": "Huruf vokal I."
+    },
+    {
+      "id": "vowel_i_word_1",
+      "kategori": "contoh_vokal",
+      "kata": "Ikan",
+      "teks_tts": "I untuk Ikan."
+    },
+    {
+      "id": "vowel_i_word_2",
+      "kategori": "contoh_vokal",
+      "kata": "Itik",
+      "teks_tts": "I untuk Itik."
+    },
+    {
+      "id": "vowel_i_word_3",
+      "kategori": "contoh_vokal",
+      "kata": "Ibu",
+      "teks_tts": "I untuk Ibu."
+    },
+    {
+      "id": "vowel_u",
+      "kategori": "ejaan_vokal",
+      "kata": "U",
+      "teks_tts": "Huruf vokal U."
+    },
+    {
+      "id": "vowel_u_word_1",
+      "kategori": "contoh_vokal",
+      "kata": "Ular",
+      "teks_tts": "U untuk Ular."
+    },
+    {
+      "id": "vowel_u_word_2",
+      "kategori": "contoh_vokal",
+      "kata": "Udang",
+      "teks_tts": "U untuk Udang."
+    },
+    {
+      "id": "vowel_u_word_3",
+      "kategori": "contoh_vokal",
+      "kata": "Ubi",
+      "teks_tts": "U untuk Ubi."
+    },
+    {
+      "id": "vowel_e",
+      "kategori": "ejaan_vokal",
+      "kata": "E",
+      "teks_tts": "Huruf vokal E."
+    },
+    {
+      "id": "vowel_e_word_1",
+      "kategori": "contoh_vokal",
+      "kata": "Es",
+      "teks_tts": "E untuk Es."
+    },
+    {
+      "id": "vowel_e_word_2",
+      "kategori": "contoh_vokal",
+      "kata": "Ekor",
+      "teks_tts": "E untuk Ekor."
+    },
+    {
+      "id": "vowel_e_word_3",
+      "kategori": "contoh_vokal",
+      "kata": "Enak",
+      "teks_tts": "E untuk Enak."
+    },
+    {
+      "id": "vowel_o",
+      "kategori": "ejaan_vokal",
+      "kata": "O",
+      "teks_tts": "Huruf vokal O."
+    },
+    {
+      "id": "vowel_o_word_1",
+      "kategori": "contoh_vokal",
+      "kata": "Obat",
+      "teks_tts": "O untuk Obat."
+    },
+    {
+      "id": "vowel_o_word_2",
+      "kategori": "contoh_vokal",
+      "kata": "Ombak",
+      "teks_tts": "O untuk Ombak."
+    },
+    {
+      "id": "vowel_o_word_3",
+      "kategori": "contoh_vokal",
+      "kata": "Obor",
+      "teks_tts": "O untuk Obor."
+    },
+    {
+      "id": "number_0",
+      "kategori": "angka",
+      "kata": "0",
+      "teks_tts": "0."
+    },
+    {
+      "id": "number_1",
+      "kategori": "angka",
+      "kata": "1",
+      "teks_tts": "1."
+    },
+    {
+      "id": "number_2",
+      "kategori": "angka",
+      "kata": "2",
+      "teks_tts": "2."
+    },
+    {
+      "id": "number_3",
+      "kategori": "angka",
+      "kata": "3",
+      "teks_tts": "3."
+    },
+    {
+      "id": "number_4",
+      "kategori": "angka",
+      "kata": "4",
+      "teks_tts": "4."
+    },
+    {
+      "id": "number_5",
+      "kategori": "angka",
+      "kata": "5",
+      "teks_tts": "5."
+    },
+    {
+      "id": "number_6",
+      "kategori": "angka",
+      "kata": "6",
+      "teks_tts": "6."
+    },
+    {
+      "id": "number_7",
+      "kategori": "angka",
+      "kata": "7",
+      "teks_tts": "7."
+    },
+    {
+      "id": "number_8",
+      "kategori": "angka",
+      "kata": "8",
+      "teks_tts": "8."
+    },
+    {
+      "id": "number_9",
+      "kategori": "angka",
+      "kata": "9",
+      "teks_tts": "9."
+    },
+    {
+      "id": "number_10",
+      "kategori": "angka",
+      "kata": "10",
+      "teks_tts": "10."
+    },
+    {
+      "id": "feedback_correct",
+      "kategori": "umpan_balik_benar",
+      "kata": "Jawaban benar",
+      "teks_tts": "Yeay, kamu hebat!"
+    },
+    {
+      "id": "feedback_try_again",
+      "kategori": "umpan_balik_menyemangati",
+      "kata": "Jawaban belum tepat",
+      "teks_tts": "Ayo coba lagi!"
+    },
+    {
+      "id": "game_intro",
+      "kategori": "permainan",
+      "kata": "Mulai bermain",
+      "teks_tts": "Ayo main!"
+    },
+    {
+      "id": "game_question_letter",
+      "kategori": "pertanyaan_kuis",
+      "kata": "Tebak huruf",
+      "teks_tts": "Tebak huruf!"
+    },
+    {
+      "id": "game_question_object",
+      "kategori": "pertanyaan_kuis",
+      "kata": "Tebak benda",
+      "teks_tts": "Tebak benda!"
+    },
+    {
+      "id": "game_question_animal",
+      "kategori": "pertanyaan_kuis",
+      "kata": "Tebak hewan",
+      "teks_tts": "Tebak hewan!"
+    },
+    {
+      "id": "game_question_plant",
+      "kategori": "pertanyaan_kuis",
+      "kata": "Tebak tumbuhan",
+      "teks_tts": "Tebak tumbuhan!"
+    },
+    {
+      "id": "game_question_count",
+      "kategori": "pertanyaan_kuis",
+      "kata": "Berhitung",
+      "teks_tts": "Yuk, berhitung!"
+    }
+  ]
+}

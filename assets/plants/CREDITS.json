@@ -1,0 +1,742 @@
+[
+  {
+    "plant": "Alpukat",
+    "asset": "assets/plants/a_0.jpg",
+    "commons_file": "File:Avocado with cross section edit.jpg",
+    "author": "Muhammad Mahdi Karim",
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_with_cross_section_edit.jpg",
+    "description": "Avocado with its cross section. Pictured in Dar es Salaam, Tanzania. App 18 cm (7 inches) long. Ang avocado na nahahati sa dalawa na kinunan sa Dar es Salaam, Tanzania. Humahaba ng 18cm"
+  },
+  {
+    "plant": "Anggrek",
+    "asset": "assets/plants/a_1.jpg",
+    "commons_file": "File:Peristeria elata Orchi 11.jpg",
+    "author": "Orchi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Peristeria_elata_Orchi_11.jpg",
+    "description": "Peristeria elata - flowers"
+  },
+  {
+    "plant": "Asam Jawa",
+    "asset": "assets/plants/a_2.jpg",
+    "commons_file": "File:Tamarind fruits (Tamarindus indica 'Si Thong').jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tamarind_fruits_(Tamarindus_indica_%27Si_Thong%27).jpg",
+    "description": "Tamarind fruits (Tamarindus indica 'Si Thong') – whole, cracked open and three seeds. Grown in Thailand"
+  },
+  {
+    "plant": "Bayam",
+    "asset": "assets/plants/b_0.jpg",
+    "commons_file": "File:Amaranthus tricolor 2zz.jpg",
+    "author": "Photo by David J. Stang",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amaranthus_tricolor_2zz.jpg",
+    "description": "Location taken: American Plant Food Company, 7405 River Road, Bethesda MD.. Names: Amaranthus tricolor L., Amarant Trekhtsvetnyi, Amarante Comestible, Amarante De Gange, Amarante Du Gange, Amarante Tricolore, Amaranth, Amaranto, Amarantos, Amarantos a Folhas, Aupa, Bayam hijau, Carurú, Cerikkirai, Chaulaai (Chaulai), Chauli, Chavleri, Chinese Amaranth,&lt;SP&gt;Chinese Spinach, Chinese-Spinach, Chinesischer Salat, Cirukirai, Dreifarbiger Fuchsschwanz, Early Splendor Amaranthus, Een Choy, Espinafre Africano, Gemüseamarant, Ha Geitou ganraikou, Hageito, Hiyu, Hong Xian (Taiwan), Joseph´s Coat, Joseph´s-Coat, Joseph's Coat, Joseph's-Coat, Josephs Coat, Lal Bhaji, Lal Sag, Math, Moco De Pavo, Papegøjeamarant, Papegojamarant, Papegøjeamarant, Pariétaire Noire, Pariétaire Sauvage, Rajgeera, Rajgira, Rajkiri, shiritsa Trekhtsvetnaia, Sultan borgi, Summer Poinsettia, Summer-Poinsettia, Surinamesischer Fuchsschwanz, Tampala, Tampala spinach, Thandukkeerai, Trispalvis burnotis, Üçrəng qaratərə, Vegetable amaranth, Xian, Амарант трехцветный, بستان ابروز, சிறுகீரை, മധുരച്ചീര, ハゲイトウ, 苋,"
+  },
+  {
+    "plant": "Bambu",
+    "asset": "assets/plants/b_1.jpg",
+    "commons_file": "File:Bamboo Forest, Arashiyama, Kyoto, Japan.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+    "description": "Bamboo Forest, Arashiyama, Kyoto, Japan. Focus stacking from 6 pictures (long exposure photography)."
+  },
+  {
+    "plant": "Bunga Matahari",
+    "asset": "assets/plants/b_2.jpg",
+    "commons_file": "File:Sunflower sky backdrop.jpg",
+    "author": "Fir0002",
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg",
+    "description": "Sunflower (Sunfola variety) against a blue sky. Taken in Victoria, Australia."
+  },
+  {
+    "plant": "Cokelat (pohon kakao)",
+    "asset": "assets/plants/c_0.jpg",
+    "commons_file": "File:Cacao Tree (Theobroma cacao) green pods (17348751253).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cacao_Tree_(Theobroma_cacao)_green_pods_(17348751253).jpg",
+    "description": "Bigodi Wetland Sanctuary, UGANDA"
+  },
+  {
+    "plant": "Cabai",
+    "asset": "assets/plants/c_1.jpg",
+    "commons_file": "File:Capsicum annuum 2026 G1.jpg",
+    "author": "George Chernilevsky",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_2026_G1.jpg",
+    "description": "Sweet bell pepper with fruits on the field. Ukraine, Vinnytsia Rajon."
+  },
+  {
+    "plant": "Cengkeh",
+    "asset": "assets/plants/c_2.jpg",
+    "commons_file": "File:The flowers of clove tree in Pemba island.JPG",
+    "author": "Prof. Chen Hualin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_flowers_of_clove_tree_in_Pemba_island.JPG",
+    "description": "The flowers of clove tree in Pemba island."
+  },
+  {
+    "plant": "Durian",
+    "asset": "assets/plants/d_0.jpg",
+    "commons_file": "File:Owoce Durian.jpg",
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Owoce_Durian.jpg",
+    "description": "Grafika podręcznika b:pl:Wikijunior:Owoce. Durian właściwy (Durio zibethinus)."
+  },
+  {
+    "plant": "Dandelion",
+    "asset": "assets/plants/d_1.jpg",
+    "commons_file": "File:Gesloten bloem van de paardenbloem (Taraxacum officinale) 09-05-2021. (d.j.b) 02.jpg",
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gesloten_bloem_van_de_paardenbloem_(Taraxacum_officinale)_09-05-2021._(d.j.b)_02.jpg",
+    "description": "Closed fruit of the dandelion (Taraxacum officinale) in the early morning. Focus stack of 22 photos."
+  },
+  {
+    "plant": "Daun Bawang",
+    "asset": "assets/plants/d_2.jpg",
+    "commons_file": "File:Allium fistulosum MHNT.BOT.2011.3.23.jpg",
+    "author": "Roger Culos",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Allium_fistulosum_MHNT.BOT.2011.3.23.jpg",
+    "description": "Welsh onion , fruits and seeds"
+  },
+  {
+    "plant": "Edelweis",
+    "asset": "assets/plants/e_0.jpg",
+    "commons_file": "File:CH Leontopodium alpinum 2.jpg",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CH_Leontopodium_alpinum_2.jpg",
+    "description": "Edelweiss"
+  },
+  {
+    "plant": "Eboni",
+    "asset": "assets/plants/e_1.jpg",
+    "commons_file": "File:Ebony (Diospyros Ebenum-Ebenaceae).JPG",
+    "author": "MediaJet",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ebony_(Diospyros_Ebenum-Ebenaceae).JPG",
+    "description": "The plant planted by H.E.Mr.Pham Van Dong,Prime Minister of the Socialist Republic of Vietnam on o4th March 1978 at Peradeniya Royal Botanical Gardens."
+  },
+  {
+    "plant": "Enau",
+    "asset": "assets/plants/e_2.jpg",
+    "commons_file": "File:COLLECTIE TROPENMUSEUM Bloemtros van de suikerpalm Arenga saccharifera TMnr 10011693.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Bloemtros_van_de_suikerpalm_Arenga_saccharifera_TMnr_10011693.jpg",
+    "description": "Palm tree bloom (Arecacea species)- at sugar cane plantation in Indonesia."
+  },
+  {
+    "plant": "Flamboyan",
+    "asset": "assets/plants/f_0.jpg",
+    "commons_file": "File:Flame tree mali.jpg",
+    "author": "Robin Taylor from Bamako, Mali",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flame_tree_mali.jpg",
+    "description": "A Flame tree against brick building in Mali. Tree is Delonix regia commonly known as Royal Poinciana."
+  },
+  {
+    "plant": "Ficus (beringin)",
+    "asset": "assets/plants/f_1.jpg",
+    "commons_file": "File:Ficus benjamina-weeping fig-benjamin fig 02.jpg",
+    "author": "Vijayanrajapuram",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ficus_benjamina-weeping_fig-benjamin_fig_02.jpg",
+    "description": "Ficus benjamina, commonly known as weeping fig, benjamin fig or ficus tree, is a species of flowering plant in the family Moraceae, native to Asia and Australia. It is the official tree of Bangkok. The species is also naturalized in the West Indies and in the states of Florida and Arizona in the United States. In its native range, its small fruit are favored by some birds"
+  },
+  {
+    "plant": "Frambos",
+    "asset": "assets/plants/f_2.jpg",
+    "commons_file": "File:Rubus idaeus 15-p.bot-rubus.idae-11.jpg",
+    "author": "Ayotte, Gilles, 1948-",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rubus_idaeus_15-p.bot-rubus.idae-11.jpg",
+    "description": "Nom français : framboisier rouge. Nom anglais : red raspberry. Plant en fruit (infrutescence, polydrupe, drupéoles) de framboisier rouge, en milieu naturel."
+  },
+  {
+    "plant": "Gandum",
+    "asset": "assets/plants/g_0.jpg",
+    "commons_file": "File:Triticum turgidum subsp. dicoccum MHNT.BOT.2015.2.36.jpg",
+    "author": "Roger Culos",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Triticum_turgidum_subsp._dicoccum_MHNT.BOT.2015.2.36.jpg",
+    "description": "Triticum turgidum subsp. dicoccum, Emmer wheat, seeds"
+  },
+  {
+    "plant": "Gaharu",
+    "asset": "assets/plants/g_1.jpg",
+    "commons_file": "File:Aquilaria malaccensis-1-kerala-India.jpg",
+    "author": "Yercaud-elango",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aquilaria_malaccensis-1-kerala-India.jpg",
+    "description": "Thymelaeaceae-Agar wood;Tree,flowers green or dirty yellow."
+  },
+  {
+    "plant": "Gelugur (asam gelugur)",
+    "asset": "assets/plants/g_2.jpg",
+    "commons_file": "File:Asam Gelugur (Garcinia atroviridis).jpg",
+    "author": "Mokkie",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Asam_Gelugur_(Garcinia_atroviridis).jpg",
+    "description": "Garcinia atroviridis. Common name: Asam Gelugur (Malay). Native to Peninsular Malaysia and commonly cultivated in villages. Traditionally, the fruits and leaves are used as a post-natal tonic. The leaves are used to treat high blood pressure and ear-aches. The young leaves are eaten as salads, while the fruits are eaten to suppress appetite."
+  },
+  {
+    "plant": "Harendong",
+    "asset": "assets/plants/h_0.jpg",
+    "commons_file": "File:Melastoma malabathricum 05571.JPG",
+    "author": "Vengolis",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Melastoma_malabathricum_05571.JPG",
+    "description": "Melastoma malabathricum"
+  },
+  {
+    "plant": "Haworthia",
+    "asset": "assets/plants/h_1.jpg",
+    "commons_file": "File:Asphodelaceae Haworthiopsis coarctata 1.jpg",
+    "author": "NasserHalaweh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Asphodelaceae_Haworthiopsis_coarctata_1.jpg",
+    "description": "Haworthiopsis coarctata. Hortus Botanicus Amsterdam."
+  },
+  {
+    "plant": "Hops",
+    "asset": "assets/plants/h_2.jpg",
+    "commons_file": "File:Common hop on former factory wall, Ursus (Warsaw), 2024-07-20.jpg",
+    "author": "Radomianin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Common_hop_on_former_factory_wall,_Ursus_(Warsaw),_2024-07-20.jpg",
+    "description": "Climbing plant Humulus lupulus on the outer wall of a former factory hall of the Ursus tractor factory in Warsaw. The weathered brick wall and the rusty gate fragment are remnants of the site's industrial past. At the time of the photograph, most of the factory halls had already been demolished, and today the residential complex Fabrica Ursus occupies the site, though the frontages of the former buildings were preserved in the new development."
+  },
+  {
+    "plant": "Ilalang",
+    "asset": "assets/plants/i_0.jpg",
+    "commons_file": "File:Cogon Grass Arnehar Himachal May19 D72 10265.jpg",
+    "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cogon_Grass_Arnehar_Himachal_May19_D72_10265.jpg",
+    "description": "Cogon or cotton wool grass (Imperata cylindrica), Arnehar, Mandi district, Himachal, India"
+  },
+  {
+    "plant": "Iles-iles",
+    "asset": "assets/plants/i_1.jpg",
+    "commons_file": "File:Amorphophallus muelleri 01.jpg",
+    "author": "Rillke",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amorphophallus_muelleri_01.jpg",
+    "description": "Amorphophallus muelleri in a greenhouse"
+  },
+  {
+    "plant": "Indigo",
+    "asset": "assets/plants/i_2.jpg",
+    "commons_file": "File:Indigo plant (Indigofera tinctoria L.); flowering stem with Wellcome V0042997EL.jpg",
+    "author": "Unknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Indigo_plant_(Indigofera_tinctoria_L.);_flowering_stem_with_Wellcome_V0042997EL.jpg",
+    "description": "Indigo plant (Indigofera tinctoria L.): flowering stem with separate flower and fruit segments. Coloured engraving by J.J. or J.E.Haid, c.1750, after G.D.Ehret. Iconographic Collections Keywords: Georg Dionysius Ehret; Johann-Jakob Haid; Christopher Jacob Trew; Johann Elias Haid"
+  },
+  {
+    "plant": "Jagung",
+    "asset": "assets/plants/j_0.jpg",
+    "commons_file": "File:Corn Zea mays Plant 2000px.jpg",
+    "author": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corn_Zea_mays_Plant_2000px.jpg",
+    "description": "Photograph of a young stalk of Corn (Zea mays en ). Picture taken at a farm in Lancaster County, Pennsylvaniaen. Camera and Exposure Details:Camera: Nikon D50Lens: Nikon Nikkor ED-IF AF-S DX 18-200mm f/3.5-5.6G VRExposure: 26mm (39mm in 35mm equivalent) f/13 @ 1/160 s. (200 ISO)"
+  },
+  {
+    "plant": "Jeruk",
+    "asset": "assets/plants/j_1.jpg",
+    "commons_file": "File:Citrus reticulata April 2013 Nordbaden.JPG",
+    "author": "4028mdk09",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
+    "description": "Mandarinenbäumchen (Citrus reticulata), fotografiert in einem Gewächshaus in Nordbaden (Deutschland)"
+  },
+  {
+    "plant": "Jambu",
+    "asset": "assets/plants/j_2.jpg",
+    "commons_file": "File:Guava - Psidium guajava fruit of Cuba.jpg",
+    "author": "Sarang",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guava_-_Psidium_guajava_fruit_of_Cuba.jpg",
+    "description": "some Guavas"
+  },
+  {
+    "plant": "Kelapa",
+    "asset": "assets/plants/k_0.jpg",
+    "commons_file": "File:Koh Samui Lipa Noi2.jpg",
+    "author": "Manfred Werner",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Samui_Lipa_Noi2.jpg",
+    "description": "Lipa Noi Beach on Ko Samui, Thailand, shortly after sunset with coco palm. The islands of the Ang Thong Marine National Park (Mu Koh Angthong) are visible at the horizon."
+  },
+  {
+    "plant": "Kaktus",
+    "asset": "assets/plants/k_1.jpg",
+    "commons_file": "File:Top Chin Cactus Ooty Jun25 A7CR 05768-856 zsp.jpg",
+    "author": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Top_Chin_Cactus_Ooty_Jun25_A7CR_05768-856_zsp.jpg",
+    "description": "Top view of Grafted Gymnocalycium mihanovichii (chin cactus). The host cactus has been digitally blanked out. The red body is about 3.5 cm (1.4 in) diameter. The small \"moons\" are 0.5–0.8 cm (0.20–0.31 in) diameter. Ooty, The Nilgiris, Tamil Nadu, India. Focus stack of 89 images using PMax mode of ZereneStacker."
+  },
+  {
+    "plant": "Kentang",
+    "asset": "assets/plants/k_2.jpg",
+    "commons_file": "File:Potato flowers 2016 G1.jpg",
+    "author": "George Chernilevsky",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Potato_flowers_2016_G1.jpg",
+    "description": "Potato flowers. Ukraine, Vinnytsia district, Vinnytsia region"
+  },
+  {
+    "plant": "Lobak",
+    "asset": "assets/plants/l_0.jpg",
+    "commons_file": "File:Radish 3371103037 4ab07db0bf o.jpg",
+    "author": "Self, en:User:Jengod",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg",
+    "description": "Easter egg radishes, just harvested"
+  },
+  {
+    "plant": "Lumut",
+    "asset": "assets/plants/l_1.jpg",
+    "commons_file": "File:Haeckel Muscinae.jpg",
+    "author": "Ernst Haeckel",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Haeckel_Muscinae.jpg",
+    "description": "For index to numbers, see here. Thamnium alopecurum (Linné) = Thamnobryum alopecurum (Hedw.) Nieuwl. ex Gangulee Eurhynchium praelongum (Linné) = Eurhynchium pumilum (Wilson) Schimp. Polytrichum commune (Linné) = Polytrichum commune Hedw. Sphagnum cymbifolium (Ehrhard) = Sphagnum palustre L. Splachnum luteum (Linné) = Splachnum luteum Hedw. Mnium undulatum (Hedwig) = Hypnum ligulatum F.Weber & D.Mohr Rhodobryum roseum (Schreber) = Rhodobryum roseum (Hedw.) Limpr. Physcomitrium acuminatum (Schleich.) = Physcomitrium eurystomum Sendtn. Physcomitrium ericetorum (Notaris) = Physcomitrium ericetorum (De Not.) Bruch & Schimp. Physcomitrium sphaericum (Schwaeg.) = Physcomitrium sphaericum (C.F. Ludw.) Fürnr. Sphagnum medium (Limpricht) = Sphagnum magellanicum Brid. Andreaea Thedenii (Schimper) = Andreaea obovata Thed. Hypnum castrense (Linné) = Hypnum crista-castrensis Hedw. Tetraplodon urceolatus (Schimper) = Tetraplodon urceolatus (Hedw.) Bruch & Schimp. Dissodon Hornschuchii (Greville) = Tayloria hornschuchii (Grev. & Arn.) Broth. Dissodon Froelichii (Hedwig) = Tayloria froelichiana (Hedw.) Mitt. ex Broth."
+  },
+  {
+    "plant": "Lavender",
+    "asset": "assets/plants/l_2.jpg",
+    "commons_file": "File:Lavender flower lavandula atriplicifolia.jpg",
+    "author": "Leon Brooks",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lavender_flower_lavandula_atriplicifolia.jpg",
+    "description": "Image title: Lavender flower lavandula atriplicifolia Image from Public domain images website, http://www.public-domain-image.com/full-image/flora-plants-public-domain-images-pictures/flowers-public-domain-images-pictures/lavender-flowers/lavender-flower-lavandula-atriplicifolia.jpg.html"
+  },
+  {
+    "plant": "Melati",
+    "asset": "assets/plants/m_0.jpg",
+    "commons_file": "File:Jasmine flower in hand.JPG",
+    "author": "Aathavan jaffna",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jasmine_flower_in_hand.JPG",
+    "description": "Jasmine flower in hand"
+  },
+  {
+    "plant": "Mangga",
+    "asset": "assets/plants/m_1.jpg",
+    "commons_file": "File:Mango TommyAtkins01 Asit.jpg",
+    "author": "Asit K. Ghosh Thaumaturgist",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mango_TommyAtkins01_Asit.jpg",
+    "description": "Small mangoes growing on a tree in Ghosh Grove in Rockledge, Florida."
+  },
+  {
+    "plant": "Melinjo",
+    "asset": "assets/plants/m_2.jpg",
+    "commons_file": "File:Melinjo (Gnetum gnemon) (6863727669).jpg",
+    "author": "gbohne from Berlin, Germany",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Melinjo_(Gnetum_gnemon)_(6863727669).jpg",
+    "description": "This strange fruit is a relative of Ginko and pine. It is the base of Sayur Asem, a trad. sour soup of Indonesia Kingdom: Plantae Division: Gnetophyta Class: Gnetopsida Order: Gnetales Family: Gnetaceae Genus: Gnetum Gnetum gnemon L. Indonesia, W-Java, 10km S Tangerang: BSD (Kampung), 45m asl, 04.06.2012 IMG_2060"
+  },
+  {
+    "plant": "Nangka",
+    "asset": "assets/plants/n_0.jpg",
+    "commons_file": "File:Jackfruit tree with fruit.jpg",
+    "author": "Suyash Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_with_fruit.jpg",
+    "description": "Jackfruit tree with fruit"
+  },
+  {
+    "plant": "Nanas",
+    "asset": "assets/plants/n_1.jpg",
+    "commons_file": "File:AnanasComosusOnPlant.jpg",
+    "author": "Markus Leupold-Löwenthal",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg",
+    "description": "Pineapple on its plant, Costa Rica"
+  },
+  {
+    "plant": "Nilam",
+    "asset": "assets/plants/n_2.jpg",
+    "commons_file": "File:Pogostemon cablin 001.jpg",
+    "author": "No machine-readable author provided. Valérie75 assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pogostemon_cablin_001.jpg",
+    "description": "Pogostemon cablin 17 juin 2006 Vieux jardin botanique de Göttingen"
+  },
+  {
+    "plant": "Opium",
+    "asset": "assets/plants/o_0.jpg",
+    "commons_file": "File:Schlafmohn Papaver somniferum 2019-06-17 13-19-31 (C).jpg",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Schlafmohn_Papaver_somniferum_2019-06-17_13-19-31_(C).jpg",
+    "description": "Centre of a opium poppy blossom. Stacked from 23 frames."
+  },
+  {
+    "plant": "Oncom (dari kedelai)",
+    "asset": "assets/plants/o_1.jpg",
+    "commons_file": "File:Glycine max 003.JPG",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Glycine_max_003.JPG",
+    "description": "Glycine max, Fabeceae, Soybean, fruits; Botanical Garden KIT, Karlsruhe, Germany."
+  },
+  {
+    "plant": "Orchid (anggrek)",
+    "asset": "assets/plants/o_2.jpg",
+    "commons_file": "File:Peristeria elata Orchi 11.jpg",
+    "author": "Orchi",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Peristeria_elata_Orchi_11.jpg",
+    "description": "Peristeria elata - flowers"
+  },
+  {
+    "plant": "Padi",
+    "asset": "assets/plants/p_0.jpg",
+    "commons_file": "File:Oryza sativa in Kadavoor.jpg",
+    "author": "Jeevan Jose, Kerala, India",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_in_Kadavoor.jpg",
+    "description": "Oryza sativa, commonly known as Asian rice, is the plant species most commonly referred to in English as rice. Oryza sativa is the cereal with the smallest genome, consisting of just 430Mb across 12 chromosomes. It is renowned for being easy to genetically modify, and is a model organism for cereal biology. Oryza sativa contains two major subspecies: the sticky, short grained japonica or sinica variety, and the nonsticky, long-grained indica variety. Japonica varieties are usually cultivated in dry fields, in temperate East Asia, upland areas of Southeast Asia and high elevations in South Asia, while indica varieties are mainly lowland rices, grown mostly submerged, throughout tropical Asia. Rice is known to come in a variety of colors, including: White rice, Brown rice, Black rice, Purple rice, and Red rice. The rice plant can grow up to 3.3–5.9 ft tall, occasionally more depending on the variety and soil fertility. It has long, slender leaves 50-100 cm long and 2-2.5 cm broad. The small wind-pollinated flowers are produced in a branched arching to pendulous inflorescence 30-50 cm long. The edible seed is a grain 0.5-1.2 cm long and 2-3 mm thick. Rice cultivation is well-suited to countries and regions with low labor costs and high rainfall, as it is labor-intensive to cultivate and requires ample water. Rice can be grown practically anywhere, even on a steep hill or mountain. Although its parent species are native to South Asia and certain parts of Africa, centuries of trade and exportation have made it commonplace in many cultures worldwide."
+  },
+  {
+    "plant": "Pisang",
+    "asset": "assets/plants/p_1.jpg",
+    "commons_file": "File:Banana Plant - Musa 'Mon Mari' (49370309958).jpg",
+    "author": "geoff mckay from Palmerston North, New Zealand",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Banana_Plant_-_Musa_%27Mon_Mari%27_(49370309958).jpg",
+    "description": "Banana Plant (Musa spp) is the largest herbaceous flowering plant. Herbaceous plants have no woddy stem. There are 63 species of banana, some growing to over 7m in height. The most common are the sweet banana but other species are known as plantain, which are starchy and need to be cooked to be eatable. Banana plants are naturally found throughout tropical and subtropical Asia to the western Pacific and Tanzania. Each stem normally produces a single flower spike with separate male and female flowers. Flowers develop into fruit bunches which grow in layers down a drooping stem, some weiging up to 50kg."
+  },
+  {
+    "plant": "Pepaya",
+    "asset": "assets/plants/p_2.jpg",
+    "commons_file": "File:Carica papaya 14 7 2012.jpg",
+    "author": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carica_papaya_14_7_2012.jpg",
+    "description": "Carica papaya"
+  },
+  {
+    "plant": "Quince (buah mirip pir)",
+    "asset": "assets/plants/q_0.jpg",
+    "commons_file": "File:Quince Tree fruit. Cydonia oblonga Rosaceae (30291269278).jpg",
+    "author": "gailhampshire from Cradley, Malvern, U.K",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Quince_Tree_fruit._Cydonia_oblonga_Rosaceae_(30291269278).jpg",
+    "description": "National Trust Sherborne Estate, Glos. S19/07/2018. SP179146"
+  },
+  {
+    "plant": "Rambutan",
+    "asset": "assets/plants/r_0.jpg",
+    "commons_file": "File:Rambutan tree (Nephelium lappaceum) 02 crop.JPG",
+    "author": "Michael Hermann www.CropsfortheFuture.org",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rambutan_tree_(Nephelium_lappaceum)_02_crop.JPG",
+    "description": "Rambutan tree (Nephelium lappaceum). Location: Serdang, Selangor, Malaysia"
+  },
+  {
+    "plant": "Rimbang",
+    "asset": "assets/plants/r_1.jpg",
+    "commons_file": "File:Solanum torvum 2.jpg",
+    "author": "Franz Xaver",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solanum_torvum_2.jpg",
+    "description": "Solanum torvum, Nachtschattengewächse (Solanaceae) - Kambodscha/Cambodia, Serendipity Beach bei Sihanoukville"
+  },
+  {
+    "plant": "Rosa (mawar)",
+    "asset": "assets/plants/r_2.jpg",
+    "commons_file": "File:Rosa 'Rosengräfin Marie Henriette' (actm).jpg",
+    "author": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rosa_%27Rosengr%C3%A4fin_Marie_Henriette%27_(actm).jpg",
+    "description": "Rosa 'Rosengräfin Marie Henriette'. Flower."
+  },
+  {
+    "plant": "Srikaya",
+    "asset": "assets/plants/s_0.jpg",
+    "commons_file": "File:Annona squamosa (Custurd Apple) fruit in Hyderabad, AP W IMG 9353.jpg",
+    "author": "J.M.Garg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Annona_squamosa_(Custurd_Apple)_fruit_in_Hyderabad,_AP_W_IMG_9353.jpg",
+    "description": "Custard-apple, sugar-apple, sweetsop, sitaphal or Sita's fruit, shareefah, aataa or Rahmapfel Annona squamosa in Hyderabad , India."
+  },
+  {
+    "plant": "Sawi",
+    "asset": "assets/plants/s_1.jpg",
+    "commons_file": "File:Mustard Flower.JPG",
+    "author": "Riyaas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mustard_Flower.JPG",
+    "description": "Mustards are several plant species in the genera Brassica and Sinapis whose small mustard seeds are used as a spice and, by grinding and mixing them with water, vinegar or other liquids, are turned into the condiment known as mustard or prepared mustard. The seeds are also pressed to make mustard oil, and the edible leaves can be eaten as mustard greens."
+  },
+  {
+    "plant": "Selada",
+    "asset": "assets/plants/s_2.jpg",
+    "commons_file": "File:Hydroponic lettuce leaves dark red.jpg",
+    "author": "Leon Brooks",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hydroponic_lettuce_leaves_dark_red.jpg",
+    "description": "Image title: Hydroponic lettuce leaves dark red Image from Public domain images website, http://www.public-domain-image.com/full-image/flora-plants-public-domain-images-pictures/bushes-and-shrubs-public-domain-images-pictures/hydroponic-lettuce-leaves-dark-red.jpg.html"
+  },
+  {
+    "plant": "Tomat",
+    "asset": "assets/plants/t_0.jpg",
+    "commons_file": "File:Tomato plant 2026 G2.jpg",
+    "author": "George Chernilevsky",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg",
+    "description": "Potted tomato plant (Solanum lycopersicum). A studio shot, Ukraine."
+  },
+  {
+    "plant": "Terong",
+    "asset": "assets/plants/t_1.jpg",
+    "commons_file": "File:Solanum melongena 24 08 2012 (1).JPG",
+    "author": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+    "description": "Solanum melongena fruit in plant."
+  },
+  {
+    "plant": "Tebu",
+    "asset": "assets/plants/t_2.jpg",
+    "commons_file": "File:Saccharum officinarum, Mozambique.jpg",
+    "author": "Ton Rulkens",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saccharum_officinarum,_Mozambique.jpg",
+    "description": "Flowering thick-stemmed sugar cane (Saccharum officinarum), Zembe, Manica province, Mozambique."
+  },
+  {
+    "plant": "Ubi",
+    "asset": "assets/plants/u_0.jpg",
+    "commons_file": "File:Ipomoea batatas Convolvulaceae.jpg",
+    "author": "Kostka Martin",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_Convolvulaceae.jpg",
+    "description": "Foliage of sweet potato plant (Ipomoea batatas); botanic garden in Berlin"
+  },
+  {
+    "plant": "Ulin",
+    "asset": "assets/plants/u_1.jpg",
+    "commons_file": "File:Dead Belian or Bornean Ironwood (Eusideroxylon zwageri) covered with epiphytes ... (23652830926).jpg",
+    "author": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Belian_or_Bornean_Ironwood_(Eusideroxylon_zwageri)_covered_with_epiphytes_..._(23652830926).jpg",
+    "description": "Mulu NP, Sarawak, MALAYSIA"
+  },
+  {
+    "plant": "Urang-aring",
+    "asset": "assets/plants/u_2.jpg",
+    "commons_file": "File:Eclipta prostrata (Asteraceae) 02.jpg",
+    "author": "Filo gèn'",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eclipta_prostrata_(Asteraceae)_02.jpg",
+    "description": "False daisy"
+  },
+  {
+    "plant": "Vanili",
+    "asset": "assets/plants/v_0.jpg",
+    "commons_file": "File:Vanilla planifolia Jacks. ex Andrews (6789060200).jpg",
+    "author": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_Jacks._ex_Andrews_(6789060200).jpg",
+    "description": "Orchidaceae (orchid family) » Vanilla planifolia Jacks. ex Andrews van-IL-a or van-EE-ya -- from a Spanish word meaning little pod plan-ee-FOH-lee-uh -- flat-leaved commonly known as: flat-leaved vanilla, vanilla Native to: Central America; cultivated elsewhere References: Flowers of India • Gernot Katzer's Spice Pages • Wikipedia"
+  },
+  {
+    "plant": "Vicia",
+    "asset": "assets/plants/v_1.jpg",
+    "commons_file": "File:(MHNT) Vicia sativa.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Vicia_sativa.jpg",
+    "description": "Common vetch"
+  },
+  {
+    "plant": "Vinca",
+    "asset": "assets/plants/v_2.jpg",
+    "commons_file": "File:Catharanthus roseus flower bud, Burdwan, West Bengal, India 12 09 2012.JPG",
+    "author": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Catharanthus_roseus_flower_bud,_Burdwan,_West_Bengal,_India_12_09_2012.JPG",
+    "description": "Catharanthus roseus pink flowerbud."
+  },
+  {
+    "plant": "Waru",
+    "asset": "assets/plants/w_0.jpg",
+    "commons_file": "File:Belipata (Konkani बेलीपटा) (49634292016).jpg",
+    "author": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Belipata_(Konkani_%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%AA%E0%A4%9F%E0%A4%BE)_(49634292016).jpg",
+    "description": "&lt;a href=\"https://www.flickr.com/search/?q=Malvaceae&w=91314344@N00&m=tags&z=m\"&gt;Malvaceae&lt;/a&gt; (mallow family) » &lt;a href=\"https://www.flickr.com/search/?q=Taliparititiliaceum&w=91314344@N00&m=tags&z=m\"&gt;Talipariti tiliaceum&lt;/a&gt; (L.) Fryxell tah-lip-uh-RYE-tee -- derived from Tamil name (தாளிப்பருத்தி tali-p-parutti) of the plant ... &lt;a href=\"http://davesgarden.com/guides/botanary/search.php?search_text=Talipariti\" rel=\"noreferrer nofollow\"&gt;Dave's Botanary&lt;/a&gt; til-ee-AH-see-um -- resembling Tilia genus; referring to the similarity in the leaves ... &lt;a href=\"http://davesgarden.com/guides/botanary/search.php?search_text=tiliaceum\" rel=\"noreferrer nofollow\"&gt;Dave's Botanary&lt;/a&gt; commonly known as: beach hibiscus, coastal cottonwood, coastal hibiscus, cottontree, cottonwood hibiscus, green cottonwood, mahoe, sea hibiscus, sea-coast rose-mallow, tree mallow, yellow mallow tree • Assamese: ৰত্নাকৰ ফুল ratnakara phula • Bengali: বোলা bola, হলদে বোলা halade bola, ছেলবা chelaba, সমুদ্রজবা samudrajaba • Hindi: बोला bola, चेल्वा chelwa, पोला pola • Kannada: ಬಿಳಿಪಟ್ಟ bilipatta, ಕಾರ್ಕ್ ಬೆಂಡು kaark bendu, ಸಮುದ್ರ ತೀರದತ್ತಿ samudra theeradatthi • Konkani: बेलीपटा belipata, खारीकापुसी kharikapusi • Malayalam: തൈപ്പരുത്തി thaipparutti • Marathi: बेलपटा belpata • Odia: ବଣିଆ bania, ବଣିଆଁ bananya • Sanskrit: बला bala • Tamil: நீர்ப்பருத்தி nir-p-parutti, தாளிப்பருத்தி tali-p-parutti • Telugu: చేరిగోగు cherigogu, ఎర్రగోగు erragogu, ఎట్టగోగు ettagogu Distribution: pantropical References: &lt;a href=\"http://www.flowersofindia.net/catalog/slides/Sea Hibiscus.html\" rel=\"noreferrer nofollow\"&gt;Flowers of India&lt;/a&gt; • &lt;a href=\"http://tropical.theferns.info/viewtropical.php?id=Talipariti+tiliaceum\" rel=\"noreferrer nofollow\"&gt;Useful Tropical Plants&lt;/a&gt;"
+  },
+  {
+    "plant": "Wijaya Kusuma",
+    "asset": "assets/plants/w_1.jpg",
+    "commons_file": "File:Epiphyllum Oxypetalum (Queen of the night) JPN1.jpg",
+    "author": "Gon ksg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Epiphyllum_Oxypetalum_(Queen_of_the_night)_JPN1.jpg",
+    "description": "9輪の月下美人の花が一晩に開花した様子"
+  },
+  {
+    "plant": "Wortel",
+    "asset": "assets/plants/w_2.jpg",
+    "commons_file": "File:A carrot (Daucus carota); root with leaves. Wellcome V0043624.jpg",
+    "author": "Unknown author",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_carrot_(Daucus_carota);_root_with_leaves._Wellcome_V0043624.jpg",
+    "description": "A carrot (Daucus carota): root with leaves. Watercolour. (Right) Chinese boxthorn (Lycium barbarum): stem with leaves. Watercolour. (Left) Iconographic Collections Keywords: chinese boxthorn; CARROT; Daucus carota"
+  },
+  {
+    "plant": "Xanthium",
+    "asset": "assets/plants/x_0.jpg",
+    "commons_file": "File:Xanthium indicum-2-xavier cottege-yercaud-salem-India.JPG",
+    "author": "Yercaud-elango",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Xanthium_indicum-2-xavier_cottege-yercaud-salem-India.JPG",
+    "description": "Asteraceae-shrub,flowers pistillate head,surrounded by a spiny involcre,fruit hooded mojertion."
+  },
+  {
+    "plant": "Yarrow",
+    "asset": "assets/plants/y_0.jpg",
+    "commons_file": "File:Misumena vatia on Achillea millefolium qtl2.jpg",
+    "author": "Quartl",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Misumena_vatia_on_Achillea_millefolium_qtl2.jpg",
+    "description": "Flower Crab Spider (Misumena vatia) on Common Yarrow (Achillea millefolium) near the old airstrip, Frankfurt, Germany."
+  },
+  {
+    "plant": "Yacón",
+    "asset": "assets/plants/y_1.jpg",
+    "commons_file": "File:Yacon plant (Smallanthus sonchifolius).JPG",
+    "author": "NusHub",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yacon_plant_(Smallanthus_sonchifolius).JPG",
+    "description": "A fully grown yacon plant at Lima, Peru."
+  },
+  {
+    "plant": "Ylang-ylang",
+    "asset": "assets/plants/y_2.jpg",
+    "commons_file": "File:Cananga odorata 02.JPG",
+    "author": "Prenn",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cananga_odorata_02.JPG",
+    "description": "Ylang-ylang"
+  },
+  {
+    "plant": "Zaitun",
+    "asset": "assets/plants/z_0.jpg",
+    "commons_file": "File:(MHNT) Olea europaea - Inflorescence and leaves.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Olea_europaea_-_Inflorescence_and_leaves.jpg",
+    "description": "Reeve's spiraea - Inflorescence and leaves"
+  },
+  {
+    "plant": "Zinnia",
+    "asset": "assets/plants/z_1.jpg",
+    "commons_file": "File:Zinnia elegans with Bombus 01.JPG",
+    "author": "Simon Koopmann",
+    "license": "CC BY-SA 2.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zinnia_elegans_with_Bombus_01.JPG",
+    "description": "Zinnia (Zinnia elegans) with a buff-tailed bumblebee (Bombus terrestris), Picture was taken in a garden in Épinal, France"
+  },
+  {
+    "plant": "Zamio",
+    "asset": "assets/plants/z_2.jpg",
+    "commons_file": "File:Zamioculcas zamiifolia 1.jpg",
+    "author": "User:WeFt",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia_1.jpg",
+    "description": "Photo d'un Zamioculcas zamiifolia cultivé. Famille des Araceae"
+  }
+]
